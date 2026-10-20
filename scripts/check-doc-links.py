@@ -14,6 +14,8 @@ import argparse
 from pathlib import Path
 from urllib.parse import unquote
 
+import utils.transport
+import utils.session
 # Regex to find markdown links: [text](target)
 LINK_PATTERN = re.compile(r'(?<!\!)\[([^\]]+)\]\(([^)]+)\)')
 
